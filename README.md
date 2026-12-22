@@ -9,6 +9,7 @@ Built with a Seeed Studio XIAO ESP32C3 and an MPU6050 motion sensor.
 [![Board](https://img.shields.io/badge/board-XIAO%20ESP32C3-e5322b)](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 [![Arduino](https://img.shields.io/badge/code-Arduino-00878F)](https://www.arduino.cc/)
 [![Bluetooth](https://img.shields.io/badge/Bluetooth-LE%20mouse-0082FC)](#how-it-works)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 <table>
 <tr>
@@ -20554,11 +20555,12 @@ air-mouse/
 │   ├── 3d-model/              3D layout (STL)
 │   ├── images/                circuit diagram, 3D views, photo
 │   └── README.md              parts, wiring, setup, controls
-└── air-mouse-part-2/          two touch pads and a battery
-    ├── air_mouse_part_2/      Arduino code
-    ├── 3d-model/              3D layout (STL)
-    ├── images/                circuit diagram, 3D views, photo
-    └── README.md              parts, wiring, setup, controls
+├── air-mouse-part-2/          two touch pads and a battery
+│   ├── air_mouse_part_2/      Arduino code
+│   ├── 3d-model/              3D layout (STL)
+│   ├── images/                circuit diagram, 3D views, photo
+│   └── README.md              parts, wiring, setup, controls
+└── LICENSE
 ```
 
 ## Status
@@ -20568,3 +20570,7 @@ Both versions are working prototypes, used with a MacBook. Other computers that 
 ## Follow the build
 
 I post my builds on Instagram: [@buildwithrafay](https://www.instagram.com/buildwithrafay/). Found a bug or have an idea? Open an [issue](../../issues).
+
+## License
+
+[MIT](LICENSE). Use it, change it and build your own.
